@@ -32,6 +32,7 @@
 - [Inverse Design Workshop](https://github.com/fancompute/workshop-invdesign) - Hands-on workshop materials. *(Fan Group, Stanford)*
 - [Ceviche Challenges](https://github.com/google/ceviche-challenges) - Suite of photonic inverse design challenge problems. *(Google)*
 - [invrs-io Gym](https://github.com/invrs-io/gym) - Collection of nanophotonic inverse design challenges with common interface.
+- [Etchback](https://github.com/luyan3/etchback) - Interactive splitter design example comparing adjoint sensitivities with finite pixel edits on a binary mask.
 - [Inverse Design Tutorial (Christiansen & Sigmund, 2021)](https://doi.org/10.1364/JOSAB.406048) - Comprehensive tutorial on topology optimization for photonics.
 - [DTU TopOpt MATLAB Codes](https://www.topopt.mek.dtu.dk/Apps-and-software/Matlab-codes-electromagnetic-topology-optimization) - Companion MATLAB/COMSOL code for the Christiansen & Sigmund tutorial.
 - [Tidy3D Inverse Design Lectures](https://www.flexcompute.com/tidy3d/learning-center/inverse-design/) - Free video lecture series on inverse design methods.
